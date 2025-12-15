@@ -2,7 +2,7 @@ Build
 - Standard Maven project.
 - Dependencies:
     - Apache Commons Lang (String utilities used for basic validation).
-    - JUnit 5 (unit tests).
+    - JUnit 6 (unit tests).
 
 Assumptions and design notes
 - I treated the provided models as out of scope to modify, so aggregation updates are implemented using immutable model
